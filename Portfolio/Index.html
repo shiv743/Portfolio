@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Tarun Kumar | Junior Data Analyst & Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Tarun Kumar — Junior Data Analyst & Junior Developer in Alberta. Projects, skills, and contact info."
+    />
+    <meta name="theme-color" content="#0b1220" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav id="desktop-nav" class="nav">
+        <a class="logo" href="#profile" aria-label="Go to top">Tarun Kumar</a>
+        <ul class="nav-links" aria-label="Primary navigation">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav id="hamburger-nav" class="nav">
+        <a class="logo" href="#profile" aria-label="Go to top">Tarun Kumar</a>
+        <div class="hamburger-menu">
+          <button
+            class="hamburger-icon"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            onclick="toggleMenu()"
+            type="button"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <ul id="mobile-menu" class="menu-links" aria-label="Mobile navigation">
+            <li><a href="#about" onclick="toggleMenu()">About</a></li>
+            <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+            <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+            <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section id="profile" class="section hero">
+        <div class="hero__grid">
+          <div class="section__pic-container hero__pic">
+            <img
+              src="./assets/profile-pic-2.jpg"
+              alt="Tarun Kumar portrait"
+              class="hero__img"
+              loading="eager"
+            />
+          </div>
+
+          <div class="section__text hero__text">
+            <p class="eyebrow">Hello, I'm</p>
+            <h1 class="title">Tarun Kumar</h1>
+            <p class="subtitle">
+              Junior Data Analyst • Software tester • Alberta, Canada
+            </p>
+
+            <p class="lead">
+              I build clean web apps and love turning data into clear insights.
+              Open to full‑time, on‑site roles across Alberta.
+            </p>
+
+            <div class="btn-container">
+              <a class="btn btn-primary" href="./assets/Main_ressume 3.pdf" target="_blank" rel="noopener">
+                Download Resume
+              </a>
+              <a class="btn btn-secondary" href="#projects">View Projects</a>
+            </div>
+
+            <div class="quick-links" aria-label="Social links">
+              <a
+                class="icon-btn"
+                href="https://www.linkedin.com/in/tarun-kumar-912736332/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open LinkedIn profile"
+              >
+                <img src="./assets/linkedin.png" alt="" class="icon" />
+              </a>
+
+              <a
+                class="icon-btn"
+                href="https://github.com/shiv743"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open GitHub profile"
+              >
+                <img src="./assets/github.png" alt="" class="icon" />
+              </a>
+
+              <a class="icon-btn" href="#contact" aria-label="Jump to contact">
+                <img src="./assets/email.png" alt="" class="icon" />
+              </a>
+            </div>
+
+            <div class="badges" aria-label="Highlights">
+              <span class="badge">2‑year Computer Programming Diploma</span>
+              <span class="badge">SQL • Python • Power BI (learning)</span>
+              <span class="badge">React • Node • Spring Boot</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section">
+        <div class="section-header">
+          <p class="section__text__p1">Get to know more</p>
+          <h2 class="section-title">About</h2>
+        </div>
+
+        <div class="section-container about">
+          <div class="section__pic-container about__pic">
+            <img
+              src="./assets/main_photo.jpg"
+              alt="Tarun Kumar working on a laptop"
+              class="about-pic"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="about-details-container">
+            <div class="about-containers">
+              <div class="details-container">
+                <img src="./assets/education.png" alt="" class="icon" />
+                <h3>Education</h3>
+                <p>Computer Programming Diploma<br />Red Deer Polytechnic College</p>
+              </div>
+
+              <div class="details-container">
+                <img src="./assets/experience.png" alt="" class="icon" />
+                <h3>Focus</h3>
+                <p>Junior Data Analyst<br />Junior Developer</p>
+              </div>
+            </div>
+
+            <div class="text-container">
+              <p>
+                I’m a developer who enjoys practical, job-ready projects—building
+                dashboards, APIs, and clean user interfaces. I’m currently focusing
+                on data analytics (SQL, Python, and visualization) while continuing
+                to ship full‑stack apps with React/Node and Spring Boot.
+              </p>
+
+              <ul class="bullets">
+                <li>Strong fundamentals in web development and REST APIs</li>
+                <li>Comfortable with databases (MongoDB, PostgreSQL basics)</li>
+                <li>Learning: Power BI, advanced SQL, data modeling</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section">
+        <div class="section-header">
+          <p class="section__text__p1">What I use</p>
+          <h2 class="section-title">Skills</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3 class="card-title">Data & Analytics</h3>
+            <div class="pill-row" aria-label="Data skills">
+              <span class="pill">SQL</span>
+              <span class="pill">PostgreSQL</span>
+              <span class="pill">Excel</span>
+              <span class="pill">Python (learning)</span>
+              <span class="pill">Power BI (learning)</span>
+              <span class="pill">Data Cleaning</span>
+              <span class="pill">Reporting</span>
+            </div>
+            <p class="card-note">
+              Goal: build 3–5 portfolio dashboards + SQL case studies tailored to Alberta roles.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 class="card-title">Development</h3>
+            <div class="pill-row" aria-label="Development skills">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">React</span>
+              <span class="pill">Node.js</span>
+              <span class="pill">Express</span>
+              <span class="pill">Spring Boot</span>
+              <span class="pill">Git/GitHub</span>
+              <span class="pill">REST APIs</span>
+              <span class="pill">MongoDB</span>
+            </div>
+            <p class="card-note">
+              I focus on clean UI, accessibility, and production-friendly code structure.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section">
+        <div class="section-header">
+          <p class="section__text__p1">Browse my work</p>
+          <h2 class="section-title">Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-media">
+              <img src="./assets/project-1.png" alt="Cred Go project preview" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Cred Go — Credit Comparison Tool</h3>
+              <p class="project-desc">
+                A web app for exploring and comparing credit score concepts with a clean UI and API-driven data.
+              </p>
+              <div class="project-tech">
+                <span class="pill pill-sm">React</span>
+                <span class="pill pill-sm">Spring Boot</span>
+                <span class="pill pill-sm">REST API</span>
+              </div>
+              <div class="btn-container left">
+                <a class="btn btn-secondary project-btn" href="https://github.com/shiv743/Credgo" target="_blank" rel="noopener">GitHub</a>
+                <a class="btn btn-primary project-btn" href="https://cred-go.onrender.com/" target="_blank" rel="noopener">Live</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-media">
+              <img src="./assets/project-2.png" alt="Car Dealership project preview" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Car Dealership Website</h3>
+              <p class="project-desc">
+                Full‑stack dealership platform with inventory browsing, filtering, and booking workflow.
+              </p>
+              <div class="project-tech">
+                <span class="pill pill-sm">React</span>
+                <span class="pill pill-sm">Spring Boot</span>
+                <span class="pill pill-sm">MySQL</span>
+              </div>
+              <div class="btn-container left">
+                <a class="btn btn-secondary project-btn" href="https://github.com/shiv743/Cardealership_TK" target="_blank" rel="noopener">GitHub</a>
+                <a class="btn btn-primary project-btn" href="https://cardealershipt.netlify.app/" target="_blank" rel="noopener">Live</a>
+                
+              </div>
+            </div>
+          </article>
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-media">
+              <img src="./assets/weather11.jpg" alt="weatherPhoto" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Weather App</h3>
+              <p class="project-desc">
+                Check all cities weather but with twist !!
+              </p>
+              <div class="project-tech">
+                <span class="pill pill-sm">JavaScript</span>
+                <span class="pill pill-sm">HTML</span>
+                
+              </div>
+              <div class="btn-container left">
+                <a class="btn btn-secondary project-btn" href="https://github.com/shiv743/Wheather_app" target="_blank" rel="noopener">GitHub</a>
+                <a class="btn btn-primary project-btn" href="https://wheatherappall.netlify.app/" target="_blank" rel="noopener">Live</a>
+              </div>
+              <p class="hint">
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+          
+
+      <!-- CONTACT -->
+      <section id="contact" class="section contact">
+        <div class="section-header">
+          <p class="section__text__p1">Let’s connect</p>
+          <h2 class="section-title">Contact</h2>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-row">
+            <img src="./assets/email.png" alt="" class="icon contact-icon" />
+            <a href="mailto:Tarunkaushal.02468@gmail.com">Tarunkaushal.02468@gmail.com</a>
+          </div>
+
+          <div class="contact-row">
+            <img src="./assets/linkedin.png" alt="" class="icon contact-icon" />
+            <a href="https://www.linkedin.com/in/tarun-kumar-912736332/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-meta">Location:</span>
+            <span>Alberta, Canada (open to Red Deer / Calgary / Edmonton)</span>
+          </div>
+        </div>
+
+        <p class="contact-note">
+          If you’re hiring for a Junior Data Analyst, Junior Developer, or IT Support role, I’d love to chat.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <ul class="nav-links small">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <p>© <span id="year"></span> Tarun Kumar. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

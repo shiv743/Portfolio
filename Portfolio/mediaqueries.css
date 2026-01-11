@@ -1,0 +1,58 @@
+/* Responsive */
+
+@media screen and (max-width: 980px) {
+  #desktop-nav {
+    display: none;
+  }
+
+  #hamburger-nav {
+    display: flex;
+  }
+
+  .hero__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__text {
+    text-align: center;
+  }
+
+  .lead {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .quick-links {
+    justify-content: center;
+  }
+
+  .btn-container {
+    justify-content: center;
+  }
+
+  .section-container {
+    grid-template-columns: 1fr;
+  }
+
+  .about-containers {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 520px) {
+  .section {
+    padding: 4rem 1rem;
+  }
+
+  .btn {
+    min-width: 100%;
+  }
+}
